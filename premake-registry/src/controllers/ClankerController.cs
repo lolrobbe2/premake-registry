@@ -77,5 +77,14 @@ namespace premake.controllers
 
             return Content(content, "text/plain; charset=utf-8");
         }
+        [HttpGet("/googled68c89a4afaab9ef.html")]
+        [Produces("text/plain")]
+        public ContentResult GoogleVerification()
+        {
+            return Content(
+                "google-site-verification: googled68c89a4afaab9ef.html",
+                "text/plain"
+            );
+        }
     }
 }
