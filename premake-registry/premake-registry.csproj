@@ -41,6 +41,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="src\Config.cs" />
+    <Compile Include="src\controllers\ClankerController.cs" />
     <Compile Include="src\controllers\SiteMapController.cs" />
     <Compile Include="src\FireBase\ServiceAccountCredentials.cs" />
     <Compile Include="src\FireBase\ServiceCollectionExtension.cs" />

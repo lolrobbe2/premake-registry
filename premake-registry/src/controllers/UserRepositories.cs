@@ -41,7 +41,7 @@ namespace premake.controllers
         public async Task<ActionResult<IReadOnlyList<RegistryRepo>>> Search(
             [FromQuery] RepoSearchType type,
             [FromQuery] string? value,
-            [FromQuery] int page = 10)
+            [FromQuery] int page = 0)
         {
             IReadOnlyList<RegistryRepo> results;
             IReadOnlyList<RegistryRepo> indexResults;
