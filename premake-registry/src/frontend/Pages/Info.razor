@@ -24,12 +24,23 @@
 
 @inject CurrentUser User;
 @inject IJSRuntime JSRuntime;
+<PageTitle>@($"{repoName} by {owner} | Premake Registry")</PageTitle>
 <h2>@owner / @repoName</h2>
-
+<HeadContent>
+    <meta name="description"
+          content="@SeoDescription" />
+    <meta property="og:title"
+          content="@($"{repoName} by {owner} | Premake Registry")" />
+    <meta property="og:description"
+          content="@SeoDescription" />
+    <link rel="canonical" href="@CanonicalUrl" />
+    <meta property="og:url" content="@CanonicalUrl" />
+</HeadContent>
 
 <LoadingContainer Tasks="loadTasks.ToArray()">
     @if (repo != null && userRepo != null)
     {
+        
         <div class="info-container">
             <div class="repo-header">
                 <p>@repo.RepoName</p>
@@ -105,6 +116,14 @@
         .UseBootstrap()
         .Build();    private bool isOwner => owner == user.UserName;
     private bool ShowConfirm = false;
+
+    private string SeoDescription =>
+        !string.IsNullOrWhiteSpace(userRepo?.description)
+            ? userRepo.description ?? string.Empty
+            : $"Premake {(repo?.isLib == true ? "library" : "module")} {owner}/{repoName} registered in the Premake Registry.";
+
+    private string CanonicalUrl =>
+        $"{NavManager.BaseUri.TrimEnd('/')}/info/{Uri.EscapeDataString(owner)}/{Uri.EscapeDataString(repoName)}";
 
     protected override void OnInitialized()
     {

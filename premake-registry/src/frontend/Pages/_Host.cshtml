@@ -1,4 +1,5 @@
 ﻿@page "/"
+@using Microsoft.AspNetCore.Components.Web
 @using premake_registry.src.frontend.Pages
 @addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @{
@@ -8,6 +9,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <component type="typeof(HeadOutlet)"
+               render-mode="ServerPrerendered" />
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Premake Registry</title>
@@ -21,7 +24,7 @@
     <meta property="og:title" content="Premake Registry" />
     <meta property="og:description" content="Discover and share Premake modules and libraries." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://premake-registry.onrender.com/" />
+    <meta property="og:url" content="https://premake-registry-ywxg.onrender.com/" />
     <noscript>
         Premake Registry API
 
@@ -143,9 +146,10 @@
     </style>
 </head>
 <body>
-   
-    <component type="typeof(App)" render-mode="Server" />
 
+
+    <component type="typeof(App)"
+               render-mode="ServerPrerendered" />
     <script src="_framework/blazor.server.js"></script>
 </body>
 </html>

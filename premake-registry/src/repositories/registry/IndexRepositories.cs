@@ -131,6 +131,12 @@ namespace premake.repositories.registry
                 Console.WriteLine($"Failed to refresh index: {ex.Message}");
             }
         }
+        public int GetPageCount()
+        {
+            int repositoryCount = _commonIndex.libraries.Sum(entry => entry.Value.Count);
+
+            return (repositoryCount + pageSize - 1) / pageSize;
+        }
     }
 }
 

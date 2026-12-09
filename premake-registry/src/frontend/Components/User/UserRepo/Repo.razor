@@ -21,6 +21,15 @@
             
                 @buttonSymbol
             </button>
+            @if (IsInfo)
+            {
+                <a href="@($"/info/{repo.full_name}")"
+                   aria-label="@($"View {repo.name} details")"
+                   title="@($"View {repo.name} details")"
+                   tabindex="-1"
+                   style="position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);">
+                </a>
+            }
         }
     </div>
 
