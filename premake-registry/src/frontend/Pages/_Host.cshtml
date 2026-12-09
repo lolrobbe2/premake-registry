@@ -9,6 +9,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <component type="typeof(HeadOutlet)"
+               render-mode="ServerPrerendered" />
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Premake Registry</title>
@@ -144,8 +146,7 @@
     </style>
 </head>
 <body>
-    <component type="typeof(HeadOutlet)"
-               render-mode="ServerPrerendered" />
+
 
     <component type="typeof(App)"
                render-mode="ServerPrerendered" />
