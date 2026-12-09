@@ -31,11 +31,11 @@ architecture "x86_64"
          "Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation: 9.0.8", 
          "ClosedXML:0.105.0", 
          "Microsoft.EntityFrameworkCore.InMemory:9.0.0", 
-         "OpenIddict.AspNetCore:7.2.0", 
-         "OpenIddict.EntityFrameworkCore:7.2.0",
-         "OpenIddict.Client.WebIntegration:7.2.0",
-         "OpenIddict.Client.SystemNetHttp:7.2.0",
-         "OpenIddict.Validation.SystemNetHttp:7.2.0",
+         "OpenIddict.AspNetCore:7.10.1", 
+         "OpenIddict.EntityFrameworkCore:7.10.1",
+         "OpenIddict.Client.WebIntegration:7.10.1",
+         "OpenIddict.Client.SystemNetHttp:7.10.1",
+         "OpenIddict.Validation.SystemNetHttp:7.10.1",
          "Markdig:0.44.0",
          "YamlDotNet:16.3.0"
       }
