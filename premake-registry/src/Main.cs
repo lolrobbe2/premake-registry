@@ -146,7 +146,7 @@ if (host.Environment.IsDevelopment())
     host.UseStaticFiles(new StaticFileOptions
     {
         FileProvider = new PhysicalFileProvider(
-            Path.Combine(Directory.GetCurrentDirectory(), "obj", "Debug", "net9.0", "win-x64", "scopedcss", "bundle")),
+            Path.Combine(Directory.GetCurrentDirectory(), "obj", "Debug", "net9.0", "scopedcss", "bundle")),
         RequestPath = "/css"
     });
 } else

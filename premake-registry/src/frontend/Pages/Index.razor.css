@@ -45,16 +45,28 @@
     min-height: 100vh;
 }
 
-
 .page-selection {
+    position: static !important;
+    inset: auto;
     display: flex;
     justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+    padding-block: 1rem;
 }
 
+    .page-selection .page-arrow,
+    .page-selection .page-input {
+        box-sizing: border-box;
+        width: 2.5rem;
+        height: 2.5rem;
+        flex: 0 0 2.5rem;
+    }
+
 .page-input {
-    width: 2rem;
     text-align: center;
-    margin-inline: 0.5rem;
+    padding: 0.25rem;
 }
 /* Mobile adjustments */
 @media (max-width: 37.5rem) { /* 600px equivalent */
