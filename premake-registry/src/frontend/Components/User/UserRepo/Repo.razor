@@ -6,7 +6,9 @@
 <div class="user-repo" @onclick="ToggleExpand">
     <div class="repo-header">
 
-        <img src="@repo.owner.avatar_url"
+        <img src="@(string.IsNullOrWhiteSpace(repo.owner?.avatar_url)
+                        ? "https://github.com/github.png"
+                        : repo.owner.avatar_url)"
              alt="User Avatar"
              class="avatar"
              title="Visit @repo.name repository"
